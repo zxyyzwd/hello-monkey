@@ -1,0 +1,15 @@
+# PC代理配置文件
+
+# 代理配置
+host: "0.0.0.0"
+port: 8765
+name: "default-pc"
+description: "PC代理描述"
+
+# 日志配置
+log_level: "INFO"
+
+# 心跳配置
+heartbeat:
+  enabled: true
+  interval: 30

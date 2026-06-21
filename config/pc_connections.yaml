@@ -1,0 +1,6 @@
+# PC连接配置
+pc_list:
+  - name: "远程电脑"
+    host_ip: "192.168.1.16"
+    port: 8765
+    enabled: true

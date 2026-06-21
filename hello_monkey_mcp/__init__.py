@@ -1,0 +1,1 @@
+# hello_monkey_mcp package
